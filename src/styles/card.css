@@ -1,0 +1,21 @@
+img {
+  width: 100px;
+  height: 100px;
+}
+
+#product_card {
+  padding: 10px 20px;
+  border: 1px solid #eee;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+button {
+  padding: 10px;
+}
+
+span {
+  font-weight: bold;
+  padding: 10px 20px;
+}
